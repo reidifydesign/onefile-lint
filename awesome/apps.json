@@ -142,48 +142,48 @@
   "licenses": {
     "nyblnet/bento": {
       "license": "MIT",
-      "read": "2026-11-01"
+      "read": "2026-12-02"
     },
     "TiddlyWiki/TiddlyWiki5": {
       "license": "NOASSERTION",
-      "read": "2026-11-01",
+      "read": "2026-12-02",
       "note": "GitHub could not classify the licence file"
     },
     "hypervault/hypervault.github.io": {
       "license": null,
-      "read": "2026-11-01",
+      "read": "2026-12-02",
       "note": "none stated in the repo"
     },
     "Vinarat0r/NoteMode": {
       "license": null,
-      "read": "2026-11-01",
+      "read": "2026-12-02",
       "note": "none stated in the repo"
     },
     "oidoid/linear-text": {
       "license": "AGPL-3.0",
-      "read": "2026-11-01"
+      "read": "2026-12-02"
     },
     "chr15m/slingcode": {
       "license": "MIT",
-      "read": "2026-11-01"
+      "read": "2026-12-02"
     },
     "Alamantus/FeatherWiki": {
       "license": "AGPL-3.0",
-      "read": "2026-11-01"
+      "read": "2026-12-02"
     },
     "calebmadrigal/fuzzygraph": {
       "license": null,
-      "read": "2026-11-01",
+      "read": "2026-12-02",
       "note": "none stated in the repo"
     },
     "schollz/offlinenotepad": {
       "license": null,
-      "read": "2026-11-01",
+      "read": "2026-12-02",
       "note": "none stated in the repo"
     },
     "simonw/tools": {
       "license": "Apache-2.0",
-      "read": "2026-11-01"
+      "read": "2026-12-02"
     }
   }
 }
